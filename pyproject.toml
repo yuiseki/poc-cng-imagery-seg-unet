@@ -18,7 +18,7 @@ dependencies = [
     # Model: U-Net via segmentation_models_pytorch.
     # torch is pinned to the CPU index (see [tool.uv.sources]) so we don't
     # drag in CUDA wheels.
-    "torch>=2.9,<2.13",
+    "torch>=2.13.0,<2.14",
     "torchvision>=0.24",
     "segmentation_models_pytorch>=0.5",
     # CLI
